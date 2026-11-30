@@ -104,7 +104,8 @@ export function llmsTxt(): string {
     '## Optional',
     '',
     link('Full index', `${SITE}/llms-full.txt`, 'every essay, paper, humor piece, media appearance and patent listed on the site'),
-    link('Sitemap', `${SITE}/sitemap.xml`),
+        link('Per-page markdown', `${SITE}/about.md`, 'append .md to any page URL for its markdown view, e.g. /newsletter.md or /media/transcripts/<slug>.md'),
+link('Sitemap', `${SITE}/sitemap.xml`),
     '',
   ].join('\n');
 }
