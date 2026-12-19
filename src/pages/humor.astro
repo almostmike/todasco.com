@@ -12,13 +12,13 @@ const withMeta = pieces.map((p, i) => ({ ...p, rank: i, order: i }));
   description="Published humor by Mike Todasco in Weekly Humorist, Slackjaw, Points in Case, Robot Butt, Greener Pastures and The Haven — plus the occasional quiz."
 >
   <PageHeader
-    num="03" sym="Hu" name="Humor" fam="humor" count="10"
+    num="03" sym="Hu" name="Humor" fam="humor" count={String(pieces.length)}
     title="Jokes that got past an editor"
     prose="Pieces published in places that occasionally pay real money, Weekly Humorist, Slackjaw, Points in Case, Robot Butt, Greener Pastures, The Haven."
     links={[]}
     mike="mike-humor"
     mikeAlt="Cartoon Mike Todasco laughing hard in a café while other customers stare"
-    right="Specimens 01 – 10"
+    right={`Specimens 01 – ${pieces.length}`}
   />
 
   <div class="sortbar">
@@ -37,7 +37,7 @@ const withMeta = pieces.map((p, i) => ({ ...p, rank: i, order: i }));
            style="background:var(--humor-pale)"
            data-rank={p.rank} data-date={p.date ?? ''} data-outlet={p.outlet}>
           <div class="art" style="height:150px;background:var(--panel)">
-            <img src={`/img/${p.art}.webp`} alt={`Illustration for ${p.title}`} width="520" height="300" loading="lazy" />
+            <img src={`/img/${p.art}.webp`} alt={`Illustration for ${p.title}`} class:list={[p.art === 'art-doom-couples' && 'couples-art']} width="520" height="300" loading="lazy" />
           </div>
           <div class="meta">
             <div class="row">
@@ -71,7 +71,7 @@ const withMeta = pieces.map((p, i) => ({ ...p, rank: i, order: i }));
   .sortbtn[aria-pressed="true"] { background: var(--humor); color: #FFF8EA; }
   .grid.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   @media (max-width: 1100px) { .grid.five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (max-width: 700px)  { .sortbar { padding: 12px 14px; } .grid.five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 700px)  { .sortbar { padding: 12px 14px; } .grid.five { grid-template-columns: repeat(2, minmax(0, 1fr)); } .couples-art { object-position: 59% center; } }
 </style>
 
 <script>
