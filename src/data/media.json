@@ -1,12 +1,34 @@
 [
   {
     "date": "Dec-26",
+    "outlet": "The Chrissy Russo Show",
+    "title": "AI Is Changing Everything: Cybersecurity, AI Agents & Privacy | Mike Todasco | Ep. #21",
+    "url": "https://www.youtube.com/watch?v=7bmW2nDULBQ",
+    "tags": [
+      "AI",
+      "Technology",
+      "Ethics"
+    ]
+  },
+  {
+    "date": "Dec-26",
     "outlet": "Yahoo",
     "title": "Your coworker may be a 'meat proxy.' Here's the meaning behind the latest AI-era insult.",
     "url": "https://tech.yahoo.com/showcase/your-coworker-may-be-a-meat-proxy-heres-the-meaning-behind-the-latest-ai-era-insult-170046981.html",
     "tags": [
       "AI",
       "Future of Work"
+    ]
+  },
+  {
+    "date": "Dec-26",
+    "outlet": "El Latino",
+    "title": "Una gran herramienta (A Great Tool)",
+    "url": "https://ellatinoonline.com/2026/12/03/una-gran-herramienta/",
+    "tags": [
+      "AI",
+      "Business",
+      "AI Integration"
     ]
   },
   {
